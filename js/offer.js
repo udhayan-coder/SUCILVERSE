@@ -1,15 +1,16 @@
-// Offer text-a inga maathunga: [title, description, button, link]
+// Offer text-a inga maathunga: [title, description, button, link, photo]
 const offers = [
-  ["Mobile repair", "Display, battery, charging issue? Enquire pannunga.", "Repair services", "#services"],
-  ["Accessories", "Earbuds, chargers and more.", "View products", "#products"],
-  ["Visit our shop", "RC School opposite, Perumal Palayam.", "Contact us", "#contact"]
+  ["Mobile repair", "Display, battery, charging issue? Enquire pannunga.", "Repair services", "#services", "1581092918056-0c4c3acd3789"],
+  ["Accessories", "Earbuds, chargers and more.", "View products", "#products", "1505740420928-5e560c06d30e"],
+  ["Visit our shop", "RC School opposite, Perumal Palayam.", "Contact us", "#contact", "1511707171634-5f897ff02aa9"]
 ];
 
 const banner = document.createElement("section");
 banner.className = "offer";
 banner.setAttribute("aria-label", "Offers");
-banner.innerHTML = offers.map(([title, text, label, link]) =>
-  `<div class="container offer-slide"><div><h2>${title}</h2><p>${text}</p></div><a class="btn" href="${link}">${label}</a></div>`
+banner.innerHTML = offers.map(([title, text, label, link, photo]) =>
+  `<div class="container offer-slide"><div><h2>${title}</h2><p>${text}</p><a class="btn btn-primary" href="${link}">${label}</a></div>` +
+  `<img src="https://images.unsplash.com/photo-${photo}?w=800&auto=format&fit=crop&q=80" alt=""></div>`
 ).join("") + '<div class="offer-dots">' +
   offers.map((o, i) => `<button type="button" aria-label="Offer ${i + 1}"></button>`).join("") + "</div>";
 document.querySelector("main").prepend(banner);
