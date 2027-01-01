@@ -1,12 +1,16 @@
-.offer{position:relative;background:linear-gradient(115deg,#00e5ff,#7af3ff);color:#00131a}
-.offer-slide{display:none;min-height:170px;padding:26px 0 44px;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.offer-slide.active{display:flex}
-.offer-slide h2{font-family:"Orbitron",sans-serif;font-size:clamp(22px,4vw,34px)}
-.offer-slide p{font-size:14px;margin-top:8px}
-.offer-slide .btn{background:#07111f;color:#fff}
-.offer-dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:10px}
-.offer-dots button{width:12px;height:12px;border-radius:50%;border:2px solid #00131a;background:transparent}
-.offer-dots button[aria-current="true"]{background:#00131a}
+.offer{position:relative;background:radial-gradient(circle at 75% 50%,rgba(0,229,255,0.35),transparent 55%),#0c1a2c;border-bottom:3px solid var(--cyan)}
+.offer-slide{display:none;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:36px 0 56px}
+.offer-slide.active{display:grid}
+.offer-slide h2{font-family:"Orbitron",sans-serif;font-size:clamp(28px,5vw,52px);color:var(--cyan)}
+.offer-slide p{font-size:17px;margin:14px 0 24px}
+.offer-slide img{width:100%;height:300px;object-fit:cover;border-radius:24px;border:2px solid var(--cyan);box-shadow:0 0 45px rgba(0,229,255,0.3)}
+.offer-dots{position:absolute;bottom:18px;left:0;right:0;display:flex;justify-content:center;gap:10px}
+.offer-dots button{width:12px;height:12px;border-radius:50%;border:2px solid var(--cyan);background:transparent}
+.offer-dots button[aria-current="true"]{background:var(--cyan)}
 .login-link{margin-right:10px;font-size:12px;font-weight:800;color:var(--cyan)}
 .logo{display:inline-block}
 .logo small{display:block}
+@media (max-width:750px){
+.offer-slide{grid-template-columns:1fr;gap:20px}
+.offer-slide img{height:190px}
+}
