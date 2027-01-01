@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | SUCILVERSE</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+body{min-height:100vh;display:grid;place-items:center;padding:24px}
+main{width:min(400px,100%);text-align:center}
+.contact-form{text-align:left;margin:24px 0}
+#status{margin-top:14px;font-size:13px;color:var(--cyan)}
+</style>
+</head>
+<body>
+<main>
+  <a href="index.html" class="logo">SUCIL<span>VERSE</span></a>
+  <form class="contact-form" id="loginForm">
+    <h3>Customer login</h3>
+    <label for="phone">Mobile number</label>
+    <input id="phone" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" title="10-digit mobile number" autocomplete="tel-national" required>
+    <label for="password">Password</label>
+    <input id="password" type="password" minlength="8" autocomplete="current-password" required>
+    <button type="submit" class="btn btn-primary full-button">Log in</button>
+    <p id="status" role="status"></p>
+  </form>
+  <a href="index.html">Back to shop</a>
+</main>
+<script>
+document.getElementById("loginForm").addEventListener("submit", e => {
+  e.preventDefault();
+  document.getElementById("status").textContent = "Online login is not available yet.";
+  e.target.reset();
+});
+</script>
+</body>
+</html>
