@@ -8,3 +8,5 @@
 .offer-dots button{width:12px;height:12px;border-radius:50%;border:2px solid #00131a;background:transparent}
 .offer-dots button[aria-current="true"]{background:#00131a}
 .login-link{margin-right:10px;font-size:12px;font-weight:800;color:var(--cyan)}
+.logo{display:inline-block}
+.logo small{display:block}
